@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en" style="background:#070b18"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070b18"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Islamic Pro"><title>Islamic Pro</title><style>html,body{margin:0;height:100%;background:#070b18}body{display:grid;place-items:center;text-align:center;color:#f0c55a;font:16px system-ui,-apple-system,Helvetica,Arial,sans-serif}button{margin-top:14px;padding:10px 22px;border-radius:10px;border:1px solid #f0c55a;background:none;color:#f0c55a;font:inherit}</style></head><body><div id="m">Loading Islamic Pro...</div><script>
+(async function(){var m=document.getElementById('m');
+try{var P=['app1.txt','app2.txt','app3.txt'];
+var T=await Promise.all(P.map(function(p){return fetch(p).then(function(r){if(!r.ok)throw new Error(p+' '+r.status);return r.text()})}));
+var h=T.join('');document.open();document.write(h);document.close()}
+catch(e){m.innerHTML='Could not load the app.<br><small>'+String(e&&e.message||e).slice(0,100)+'</small><br><button onclick="location.reload()">Try again</button>'}})();
+</script></body></html>
